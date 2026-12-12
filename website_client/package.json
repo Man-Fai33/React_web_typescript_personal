@@ -1,6 +1,6 @@
 {
   "name": "website_client",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "dependencies": {
     "@emotion/react": "^11.11.1",
@@ -19,7 +19,7 @@
     "handsontable": "^13.1.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.15.0",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "5.0.1",
     "styled-components": "^5.3.11",
     "typescript": "^4.9.5",
@@ -51,5 +51,13 @@
   },
   "devDependencies": {
     "tailwindcss": "^3.3.3"
+  },
+  "resolutions": {
+    "bfj": "7.0.2"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^react-router/dom$": "<rootDir>/node_modules/react-router/dist/development/dom-export.js"
+    }
   }
 }

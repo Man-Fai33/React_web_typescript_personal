@@ -3,3 +3,7 @@
 // expect(element).toHaveTextContent(/react/i)
 // learn more: https://github.com/testing-library/jest-dom
 import '@testing-library/jest-dom';
+import { TextDecoder, TextEncoder } from 'util';
+
+// react-router 7 expects the WHATWG encoding globals in Jest's jsdom environment.
+Object.assign(globalThis, { TextDecoder, TextEncoder });
