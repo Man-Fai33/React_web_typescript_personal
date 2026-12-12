@@ -18,10 +18,7 @@ var morgan = require('morgan');
 
 async function connectToDatabase() {
      try {
-          await mongoose.connect("mongodb+srv://" + process.env.M_USERNAME + ":" + process.env.M_PASSWORD + "@databaseonly.kvchjvq.mongodb.net/" + process.env.M_DBNAME + "?retryWrites=true&w=majority", {
-               useUnifiedTopology: true,
-               useNewUrlParser: true
-          });
+          await mongoose.connect("mongodb+srv://" + process.env.M_USERNAME + ":" + process.env.M_PASSWORD + "@databaseonly.kvchjvq.mongodb.net/" + process.env.M_DBNAME + "?retryWrites=true&w=majority");
           console.log("已成功连接到 MongoDB");
      } catch (error) {
           console.error("连接 MongoDB 出错：", error);
